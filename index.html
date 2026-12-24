@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xiao Ren 任潇 | Mathematics at Fudan University</title>
+<meta name="description" content="Xiao Ren (任潇), Assistant Professor at Fudan University’s Center for Applied Mathematics. Research on the Navier–Stokes and Euler equations, publications, lectures and CV.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23163e78'/%3E%3Cpath d='M3 15 C14 15 12 3 29 9 M3 20 C14 20 12 8 29 14 M3 25 C14 25 12 13 29 19' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8.5 12.2h7M8.5 16.3h7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C8 4 5 4 2 4v15c4-.4 7 0 10 1 3-1 6-1.4 10-1V4c-3 0-6 0-10 2v14"/></symbol>
+<symbol id="school" viewBox="0 0 24 24"><path d="M2 9h20L12 3 2 9zm3 3v6m5-6v6m4-6v6m5-6v6M2 21h20"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V4h13v1"/></symbol>
+<symbol id="quote" viewBox="0 0 24 24"><path d="M3 12h7V6H3v7c0 3 2 5 5 5m6-6h7V6h-7v7c0 3 2 5 5 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+</svg>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="zh" lang="zh-Hans">跳到正文</span></a>
+<header class="masthead">
+  <div class="wrap head-inner">
+    <a class="wordmark" href="#about"><svg viewBox="0 0 49 40" width="46" height="38" aria-hidden="true" class="logo" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round">
+<path d="M2 17.0 C14 17.0, 14 3.0, 27 3.0 S39 12, 47 7"/>
+<path d="M2 20.5 C14 20.5, 14 6.5, 27 6.5 S39 15, 47 10"/>
+<path d="M2 24.0 C14 24.0, 14 10.0, 27 10.0 S39 18, 47 13"/>
+<path d="M2 27.5 C14 27.5, 14 13.5, 27 13.5 S39 21, 47 16"/>
+<path d="M2 31.0 C14 31.0, 14 17.0, 27 17.0 S39 24, 47 19"/>
+<path d="M2 34.5 C14 34.5, 14 20.5, 27 20.5 S39 27, 47 22"/></svg>Xiao Ren</a>
+    <nav id="links" aria-label="Main">
+      <a href="#about"><span class="en">About</span><span class="zh" lang="zh-Hans">关于我</span></a><a href="#publications"><span class="en">Publications</span><span class="zh" lang="zh-Hans">论文</span></a><a href="#talks"><span class="en">Talks</span><span class="zh" lang="zh-Hans">报告</span></a><a href="#background"><span class="en">Background</span><span class="zh" lang="zh-Hans">学术经历</span></a><a href="#contact"><span class="en">Contact</span><span class="zh" lang="zh-Hans">联系</span></a>
+    </nav>
+    <div class="utility">
+      <button class="language" aria-label="切换到中文"><span class="en">中文</span><span class="zh" lang="zh-Hans">English</span></button>
+      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section id="about" class="intro wrap" aria-labelledby="name">
+    <div class="bio">
+      <h1 id="name">Xiao Ren <span lang="zh-Hans">任潇</span></h1>
+      <p class="role"><span class="en">Assistant Professor</span><span class="zh" lang="zh-Hans">助理教授</span></p>
+      <p class="affiliation"><a class="" href="https://am.fudan.edu.cn/" target="_blank" rel="noopener noreferrer"><span class="en">Center for Applied Mathematics, Fudan University</span><span class="zh" lang="zh-Hans">复旦大学应用数学中心</span></a></p>
+      <p class="interests"><span class="en">I study partial differential equations in fluid mechanics. My work focuses on singularity formation, steady flows, and stability for the Navier–Stokes and Euler equations.</span><span class="zh" lang="zh-Hans">我主要研究流体力学中的偏微分方程，特别是 Navier–Stokes 方程和 Euler 方程。我感兴趣的问题包括奇点的形成、稳态流的唯一性以及旋转流体的稳定性。</span></p>
+      <div class="contact-links"><a href="mailto:xren@fudan.edu.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>xren@fudan.edu.cn</a><a class="cv" href="Xiao-Ren-CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg><span class="en">Curriculum vitae</span><span class="zh" lang="zh-Hans">个人简历</span></a></div>
+    </div>
+    <div class="flow" aria-hidden="true"><canvas width="1540" height="990"></canvas></div>
+  </section>
+  <section id="publications" class="wrap section papers" aria-labelledby="pub-title">
+    <div class="section-bar">
+      <h2 id="pub-title"><span class="en">Publications</span><span class="zh" lang="zh-Hans">学术论文</span></h2>
+      <div class="controls">
+        <div class="filters" role="group" aria-label="Filter publications">
+          <button data-filter="selected" aria-pressed="true"><span class="en">Selected</span><span class="zh" lang="zh-Hans">代表作</span></button>
+          <button data-filter="journal" aria-pressed="false"><span class="en">Journal articles</span><span class="zh" lang="zh-Hans">期刊论文</span></button>
+          <button data-filter="preprint" aria-pressed="false"><span class="en">Preprints</span><span class="zh" lang="zh-Hans">预印本</span></button>
+          <button data-filter="all" aria-pressed="false"><span class="en">All</span><span class="zh" lang="zh-Hans">全部</span></button>
+        </div>
+        <button class="searchBtn" aria-label="Search papers" aria-controls="searchbar" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#search"/></svg></button>
+      </div>
+    </div>
+    <div id="searchbar" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#search"/></svg><input type="search" id="searchfield" placeholder="Search by title, author, journal or year" aria-label="Search all papers" autocomplete="off">
+      <button id="reset"><span class="en">Close</span><span class="zh" lang="zh-Hans">关闭</span></button>
+    </div>
+    <p id="results" class="sr" role="status"></p>
+    <div class="paper-list">
+    <article class="paper" id="Gevrey" data-kind="preprint" data-selected>
+      <div class="year">2026</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2612.23519" target="_blank" rel="noopener noreferrer">Finite-time blowup of Navier–Stokes with Gevrey forcing</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong></p>
+        <p class="venue"><span class="en">Preprint</span><span class="zh" lang="zh-Hans">预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2612.23519" target="_blank" rel="noopener noreferrer">arXiv:2612.23519</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2612.23519" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Gevrey" aria-label="Summary and citation — Finite-time blowup of Navier–Stokes with Gevrey forcing"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Gevrey" hidden>
+        <p><span class="en">We construct a finite-energy solution of the three-dimensional Navier–Stokes equations that starts from rest and develops a Type II singularity. The force is compactly supported and Gevrey regular in space and time. All its derivatives vanish at the singular point.</span><span class="zh" lang="zh-Hans">我们构造了三维不可压 Navier–Stokes 方程的一个有限能量解。该解从静止出发，在有限时间内形成 II 型奇点。外力具有紧支集，关于时间和空间均为 Gevrey 类，且在奇点处各阶导数均为零。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2612.23519" target="_blank" rel="noopener noreferrer">arXiv:2612.23519</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Gevrey"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Gevrey" hidden>
+          <pre tabindex="0">@misc{LR2026Gevrey,
+  author = {Zhen Lei and Xiao Ren},
+  title = {{Finite-time blowup of Navier--Stokes with Gevrey forcing}},
+  year = {2026},
+  eprint = {2612.23519},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2612.23519}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Simplified" data-kind="preprint">
+      <div class="year">2026</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2611.41379" target="_blank" rel="noopener noreferrer">A simplified proof of finite-time blowup of Navier–Stokes with smooth forcing</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong></p>
+        <p class="venue"><span class="en">Preprint</span><span class="zh" lang="zh-Hans">预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2611.41379" target="_blank" rel="noopener noreferrer">arXiv:2611.41379</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2611.41379" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Simplified" aria-label="Summary and citation — A simplified proof of finite-time blowup of Navier–Stokes with smooth forcing"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Simplified" hidden>
+        <p><span class="en">We give a self-contained proof of OpenAI’s blowup result for smooth forcing. A finite construction joins the unforced core to an exact exterior flow. Fourier truncation then turns the correction of the oscillatory pulses into a contraction problem.</span><span class="zh" lang="zh-Hans">我们给出 OpenAI 关于光滑外力下有限时间爆破结果的一个自洽证明。通过有限步构造，将无外力内核与精确的外部流场连接起来，再利用 Fourier 截断把振荡脉冲的修正问题化为压缩映射的不动点问题。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2611.41379" target="_blank" rel="noopener noreferrer">arXiv:2611.41379</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Simplified"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Simplified" hidden>
+          <pre tabindex="0">@misc{LR2026Simplified,
+  author = {Zhen Lei and Xiao Ren},
+  title = {{A simplified proof of finite-time blowup of Navier--Stokes with smooth forcing}},
+  year = {2026},
+  eprint = {2611.41379},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2611.41379}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Pulses" data-kind="preprint">
+      <div class="year">2026</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2611.06869" target="_blank" rel="noopener noreferrer">Finite-time blowup for Navier–Stokes with smooth forcing, Part II: Residual correction via oscillatory pulses</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong></p>
+        <p class="venue"><span class="en">Expository preprint</span><span class="zh" lang="zh-Hans">讲义预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2611.06869" target="_blank" rel="noopener noreferrer">arXiv:2611.06869</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2611.06869" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Pulses" aria-label="Summary and citation — Finite-time blowup for Navier–Stokes with smooth forcing, Part II: Residual correction via oscillatory pulses"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Pulses" hidden>
+        <p><span class="en">In the second part of our exposition of OpenAI’s construction, we explain how the averaged quadratic interactions of localized oscillatory pulses cancel the singular stress left by the profiles in Part I.</span><span class="zh" lang="zh-Hans">在介绍 OpenAI 构造的第二部分中，我们说明如何利用局部化振荡脉冲的二次相互作用，在平均意义下抵消第一部分剖面中留下的奇异应力。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2611.06869" target="_blank" rel="noopener noreferrer">arXiv:2611.06869</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Pulses"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Pulses" hidden>
+          <pre tabindex="0">@misc{LR2026Pulses,
+  author = {Zhen Lei and Xiao Ren},
+  title = {{Finite-time blowup for Navier--Stokes with smooth forcing, Part II: Residual correction via oscillatory pulses}},
+  year = {2026},
+  eprint = {2611.06869},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2611.06869}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Profiles" data-kind="preprint">
+      <div class="year">2026</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2609.35406" target="_blank" rel="noopener noreferrer">Finite-time blowup for Navier–Stokes with smooth forcing, Part I: Construction of self-similar solutions with admissible stress and flat remainder</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong></p>
+        <p class="venue"><span class="en">Expository preprint</span><span class="zh" lang="zh-Hans">讲义预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2609.35406" target="_blank" rel="noopener noreferrer">arXiv:2609.35406</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2609.35406" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Profiles" aria-label="Summary and citation — Finite-time blowup for Navier–Stokes with smooth forcing, Part I: Construction of self-similar solutions with admissible stress and flat remainder"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Profiles" hidden>
+        <p><span class="en">We present the profile construction in OpenAI’s proof and introduce a linear model for the inner core. The resulting residual splits into the divergence of an admissible stress and a remainder that vanishes to all orders on fixed similarity sectors.</span><span class="zh" lang="zh-Hans">我们梳理了 OpenAI 证明中的剖面构造，并引入一个线性模型来解释内核的构造。所得残差可分解为容许应力的散度和在固定自相似扇区上任意阶消失的余项。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2609.35406" target="_blank" rel="noopener noreferrer">arXiv:2609.35406</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Profiles"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Profiles" hidden>
+          <pre tabindex="0">@misc{LR2026Profiles,
+  author = {Zhen Lei and Xiao Ren},
+  title = {{Finite-time blowup for Navier--Stokes with smooth forcing, Part I: Construction of self-similar solutions with admissible stress and flat remainder}},
+  year = {2026},
+  eprint = {2609.35406},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2609.35406}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Couette" data-kind="journal" data-selected>
+      <div class="year">2026</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1007/s00205-026-02246-9" target="_blank" rel="noopener noreferrer">On the uniqueness and structural stability of Couette–Poiseuille flow in a channel for arbitrary values of the flux</a></h3>
+        <p class="authors">Giovanni P. Galdi, Filippo Gazzola, Mikhail V. Korobkov, <strong>Xiao Ren</strong>, Gianmarco Sperone</p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1007/s00205-026-02246-9" target="_blank" rel="noopener noreferrer"><i>Archive for Rational Mechanics and Analysis</i> <strong>250</strong> (2026), 93</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2602.16460" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Couette" aria-label="Summary and citation — On the uniqueness and structural stability of Couette–Poiseuille flow in a channel for arbitrary values of the flux"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Couette" hidden>
+        <p><span class="en">For two-dimensional channel flows without flow reversal, we prove local uniqueness and structural stability under small external forces. The flux can be arbitrarily large. We also exhibit a loss of invertibility of the linearized operator when reversal occurs.</span><span class="zh" lang="zh-Hans">对于没有逆流的二维通道流，我们在不限制流量大小的条件下证明了局部唯一性及小外力下的结构稳定性，并举例说明逆流可能使线性化算子失去可逆性。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2602.16460" target="_blank" rel="noopener noreferrer">arXiv:2602.16460</a>
+          <a class="" href="https://doi.org/10.1007/s00205-026-02246-9" target="_blank" rel="noopener noreferrer">DOI 10.1007/s00205-026-02246-9</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Couette"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Couette" hidden>
+          <pre tabindex="0">@article{GGKRS2026Couette,
+  author = {Giovanni P. Galdi and Filippo Gazzola and Mikhail V. Korobkov and Xiao Ren and Gianmarco Sperone},
+  title = {{On the uniqueness and structural stability of Couette--Poiseuille flow in a channel for arbitrary values of the flux}},
+  year = {2026},
+  journal = {Archive for Rational Mechanics and Analysis},
+  volume = {250},
+  pages = {93},
+  doi = {10.1007/s00205-026-02246-9},
+  eprint = {2602.16460},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Alfven" data-kind="preprint">
+      <div class="year">2026</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2604.23735" target="_blank" rel="noopener noreferrer">On global-in-time solutions of incompressible MHD equations with small Alfvén numbers</a></h3>
+        <p class="authors">Fei Jiang, <strong>Xiao Ren</strong>, Yi Zhou</p>
+        <p class="venue"><span class="en">Preprint</span><span class="zh" lang="zh-Hans">预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2604.23735" target="_blank" rel="noopener noreferrer">arXiv:2604.23735</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2604.23735" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Alfven" aria-label="Summary and citation — On global-in-time solutions of incompressible MHD equations with small Alfvén numbers"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Alfven" hidden>
+        <p><span class="en">A strong background magnetic field weakens the interaction of waves traveling in opposite directions. We prove global existence for large perturbations when viscosity and resistivity are both positive and may differ, and study the small Alfvén number limit.</span><span class="zh" lang="zh-Hans">强背景磁场减弱了反向传播的波之间的相互作用。对于黏性系数和电阻率均为正且可以不同的情形，我们证明了大扰动解的整体存在性，并研究了小 Alfvén 数极限。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2604.23735" target="_blank" rel="noopener noreferrer">arXiv:2604.23735</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Alfven"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Alfven" hidden>
+          <pre tabindex="0">@misc{JRZ2026Alfven,
+  author = {Fei Jiang and Xiao Ren and Yi Zhou},
+  title = {{On global-in-time solutions of incompressible MHD equations with small Alfv{\'e}n numbers}},
+  year = {2026},
+  eprint = {2604.23735},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2604.23735}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Forward" data-kind="preprint" data-selected>
+      <div class="year">2026</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2601.03161" target="_blank" rel="noopener noreferrer">Forward self-similar solutions to the 2D Navier–Stokes equations</a></h3>
+        <p class="authors">Dallas Albritton, Julien Guillod, Mikhail Korobkov, <strong>Xiao Ren</strong></p>
+        <p class="venue"><span class="en">Preprint</span><span class="zh" lang="zh-Hans">预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2601.03161" target="_blank" rel="noopener noreferrer">arXiv:2601.03161</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2601.03161" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Forward" aria-label="Summary and citation — Forward self-similar solutions to the 2D Navier–Stokes equations"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Forward" hidden>
+        <p><span class="en">We construct forward self-similar solutions for arbitrarily large initial velocities homogeneous of degree −1. Numerical computations suggest that different self-similar solutions can emerge from the same initial data. The nonuniqueness question remains open in this work.</span><span class="zh" lang="zh-Hans">对于任意大的 −1 次齐次初速度，我们构造了二维 Navier–Stokes 方程的前向自相似解。数值计算提示，同一初值可能对应不同的自相似解。该文中非唯一性仍是一个开放问题。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2601.03161" target="_blank" rel="noopener noreferrer">arXiv:2601.03161</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Forward"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Forward" hidden>
+          <pre tabindex="0">@misc{AGKR2026Forward,
+  author = {Dallas Albritton and Julien Guillod and Mikhail Korobkov and Xiao Ren},
+  title = {{Forward self-similar solutions to the 2D Navier--Stokes equations}},
+  year = {2026},
+  eprint = {2601.03161},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2601.03161}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Estimates" data-kind="journal">
+      <div class="year">2025</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1007/s00021-025-00939-x" target="_blank" rel="noopener noreferrer">On basic velocity estimates for the plane steady-state Navier–Stokes system and its applications</a></h3>
+        <p class="authors">Mikhail Korobkov, <strong>Xiao Ren</strong></p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1007/s00021-025-00939-x" target="_blank" rel="noopener noreferrer"><i>Journal of Mathematical Fluid Mechanics</i> <strong>27</strong> (2025), 37</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2405.17884" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Estimates" aria-label="Summary and citation — On basic velocity estimates for the plane steady-state Navier–Stokes system and its applications"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Estimates" hidden>
+        <p><span class="en">For a steady solution in a convex planar domain, we bound the difference between velocity averages on two concentric circles by the square root of the Dirichlet integral over the intervening annulus, up to a universal constant.</span><span class="zh" lang="zh-Hans">对于平面凸区域内的稳态解，我们证明两个同心圆上的速度平均值之差可由两圆之间环域上的 Dirichlet 积分的平方根控制，常数与两个半径的比值无关。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2405.17884" target="_blank" rel="noopener noreferrer">arXiv:2405.17884</a>
+          <a class="" href="https://doi.org/10.1007/s00021-025-00939-x" target="_blank" rel="noopener noreferrer">DOI 10.1007/s00021-025-00939-x</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Estimates"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Estimates" hidden>
+          <pre tabindex="0">@article{KR2025Estimates,
+  author = {Mikhail Korobkov and Xiao Ren},
+  title = {{On basic velocity estimates for the plane steady-state Navier--Stokes system and its applications}},
+  year = {2025},
+  journal = {Journal of Mathematical Fluid Mechanics},
+  volume = {27},
+  pages = {37},
+  doi = {10.1007/s00021-025-00939-x},
+  eprint = {2405.17884},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Channels" data-kind="preprint">
+      <div class="year">2025</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2505.14642" target="_blank" rel="noopener noreferrer">The steady Navier–Stokes equations in a system of unbounded channels with sources and sinks</a></h3>
+        <p class="authors">Filippo Gazzola, Mikhail V. Korobkov, <strong>Xiao Ren</strong>, Gianmarco Sperone</p>
+        <p class="venue"><span class="en">Preprint</span><span class="zh" lang="zh-Hans">预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2505.14642" target="_blank" rel="noopener noreferrer">arXiv:2505.14642</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2505.14642" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Channels" aria-label="Summary and citation — The steady Navier–Stokes equations in a system of unbounded channels with sources and sinks"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Channels" hidden>
+        <p><span class="en">We prove existence for steady viscous flow through a junction of unbounded channels, allowing holes in the domain and large fluxes. For small data, we obtain uniqueness and convergence to Couette–Poiseuille flows at infinity.</span><span class="zh" lang="zh-Hans">对于由无界通道连接而成的多连通区域，我们证明了大流量情形下稳态黏性流解的存在性。在小数据情形下，还得到了解的唯一性以及在无穷远处向 Couette–Poiseuille 流的收敛性。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2505.14642" target="_blank" rel="noopener noreferrer">arXiv:2505.14642</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Channels"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Channels" hidden>
+          <pre tabindex="0">@misc{GKRS2025Channels,
+  author = {Filippo Gazzola and Mikhail V. Korobkov and Xiao Ren and Gianmarco Sperone},
+  title = {{The steady Navier--Stokes equations in a system of unbounded channels with sources and sinks}},
+  year = {2025},
+  eprint = {2505.14642},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2505.14642}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Geometry" data-kind="preprint" data-selected>
+      <div class="year">2025</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2501.08976" target="_blank" rel="noopener noreferrer">A geometric characterization of potential Navier–Stokes singularities</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong>, Gang Tian</p>
+        <p class="venue"><span class="en">Preprint</span><span class="zh" lang="zh-Hans">预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2501.08976" target="_blank" rel="noopener noreferrer">arXiv:2501.08976</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2501.08976" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Geometry" aria-label="Summary and citation — A geometric characterization of potential Navier–Stokes singularities"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Geometry" hidden>
+        <p><span class="en">We show that a local suitable weak solution is regular if the vorticity vectors in the region of large vorticity lie in a fixed double cone. Near a potential singularity, their directions must therefore approach every great circle on the sphere.</span><span class="zh" lang="zh-Hans">若在涡量模长较大的区域内，涡量向量均位于一个固定的双锥内，则局部适当弱解正则。因此，在可能的奇点附近，涡量方向必须任意逼近单位球面上的每一个大圆。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2501.08976" target="_blank" rel="noopener noreferrer">arXiv:2501.08976</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Geometry"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Geometry" hidden>
+          <pre tabindex="0">@misc{LRT2025Geometry,
+  author = {Zhen Lei and Xiao Ren and Gang Tian},
+  title = {{A geometric characterization of potential Navier--Stokes singularities}},
+  year = {2025},
+  eprint = {2501.08976},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2501.08976}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Radiation" data-kind="journal">
+      <div class="year">2025</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1016/j.jfa.2024.110670" target="_blank" rel="noopener noreferrer">Radiation of the energy-critical wave equation with compact support</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong>, Zhaojie Yang</p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1016/j.jfa.2024.110670" target="_blank" rel="noopener noreferrer"><i>Journal of Functional Analysis</i> <strong>288</strong> (2025), 110670</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2202.02045" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Radiation" aria-label="Summary and citation — Radiation of the energy-critical wave equation with compact support"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Radiation" hidden>
+        <p><span class="en">We obtain lower bounds on exterior energy for the energy-critical nonlinear wave equation in dimensions three through five. The initial data have compact support, and the argument allows nonradial solutions.</span><span class="zh" lang="zh-Hans">对于三至五维能量临界非线性波动方程，我们在初值具有紧支集的条件下建立了外部能量的下界，允许解不具有径向对称性。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2202.02045" target="_blank" rel="noopener noreferrer">arXiv:2202.02045</a>
+          <a class="" href="https://doi.org/10.1016/j.jfa.2024.110670" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.jfa.2024.110670</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Radiation"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Radiation" hidden>
+          <pre tabindex="0">@article{LRY2025Radiation,
+  author = {Zhen Lei and Xiao Ren and Zhaojie Yang},
+  title = {{Radiation of the energy-critical wave equation with compact support}},
+  year = {2025},
+  journal = {Journal of Functional Analysis},
+  volume = {288},
+  pages = {110670},
+  doi = {10.1016/j.jfa.2024.110670},
+  eprint = {2202.02045},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Coriolis" data-kind="preprint" data-selected>
+      <div class="year">2024</div>
+      <div class="citation">
+        <h3><a class="" href="https://arxiv.org/abs/2405.18390" target="_blank" rel="noopener noreferrer">Global solutions to the Euler–Coriolis system</a></h3>
+        <p class="authors"><strong>Xiao Ren</strong>, Gang Tian</p>
+        <p class="venue"><span class="en">Preprint</span><span class="zh" lang="zh-Hans">预印本</span><span class="mid">·</span><a class="identifier" href="https://arxiv.org/abs/2405.18390" target="_blank" rel="noopener noreferrer">arXiv:2405.18390</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2405.18390" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Coriolis" aria-label="Summary and citation — Global solutions to the Euler–Coriolis system"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Coriolis" hidden>
+        <p><span class="en">We prove global well-posedness and scattering for small, sufficiently regular and localized perturbations of rigid rotation in three dimensions. The argument allows perturbations without axial symmetry.</span><span class="zh" lang="zh-Hans">对于三维刚体旋转解的充分小、正则且局域化的扰动，我们证明了 Euler–Coriolis 系统的整体适定性和散射。扰动无需满足轴对称性。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2405.18390" target="_blank" rel="noopener noreferrer">arXiv:2405.18390</a>
+          
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Coriolis"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Coriolis" hidden>
+          <pre tabindex="0">@misc{RT2024Coriolis,
+  author = {Xiao Ren and Gang Tian},
+  title = {{Global solutions to the Euler--Coriolis system}},
+  year = {2024},
+  eprint = {2405.18390},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP},
+  url = {https://arxiv.org/abs/2405.18390}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Quantitative" data-kind="journal" data-selected>
+      <div class="year">2024</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1016/j.aim.2024.109654" target="_blank" rel="noopener noreferrer">Quantitative partial regularity of the Navier–Stokes equations and applications</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong></p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1016/j.aim.2024.109654" target="_blank" rel="noopener noreferrer"><i>Advances in Mathematics</i> <strong>445</strong> (2024), 109654</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2210.01783" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Quantitative" aria-label="Summary and citation — Quantitative partial regularity of the Navier–Stokes equations and applications"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Quantitative" hidden>
+        <p><span class="en">We sharpen the Caffarelli–Kohn–Nirenberg partial regularity theorem by a logarithmic factor. The argument also gives a quantitative lower bound for the length of intervals of regularity in a spatial direction.</span><span class="zh" lang="zh-Hans">我们将 Caffarelli–Kohn–Nirenberg 部分正则性定理改进了一个对数因子。同一方法还给出了沿一个空间方向的正则区间长度的定量下界。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2210.01783" target="_blank" rel="noopener noreferrer">arXiv:2210.01783</a>
+          <a class="" href="https://doi.org/10.1016/j.aim.2024.109654" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.aim.2024.109654</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Quantitative"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Quantitative" hidden>
+          <pre tabindex="0">@article{LR2024Quantitative,
+  author = {Zhen Lei and Xiao Ren},
+  title = {{Quantitative partial regularity of the Navier--Stokes equations and applications}},
+  year = {2024},
+  journal = {Advances in Mathematics},
+  volume = {445},
+  pages = {109654},
+  doi = {10.1016/j.aim.2024.109654},
+  eprint = {2210.01783},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Exterior" data-kind="journal">
+      <div class="year">2023</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1007/s00021-023-00792-w" target="_blank" rel="noopener noreferrer">Stationary solutions to the Navier–Stokes system in an exterior plane domain: 90 years of search, mysteries and insights</a></h3>
+        <p class="authors">Mikhail Korobkov, <strong>Xiao Ren</strong></p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1007/s00021-023-00792-w" target="_blank" rel="noopener noreferrer"><i>Journal of Mathematical Fluid Mechanics</i> <strong>25</strong> (2023), 55</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://doi.org/10.1007/s00021-023-00792-w" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#book"/></svg><span class="en">Journal</span><span class="zh" lang="zh-Hans">期刊</span></a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Exterior" aria-label="Summary and citation — Stationary solutions to the Navier–Stokes system in an exterior plane domain: 90 years of search, mysteries and insights"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Exterior" hidden>
+        <p><span class="en">This survey follows the exterior problem from Leray’s 1933 construction to recent results on existence, uniqueness and the velocity at infinity. We discuss the difficulties specific to two dimensions and the questions that remain open.</span><span class="zh" lang="zh-Hans">这篇综述从 Leray 在 1933 年的构造出发，回顾平面外区域稳态问题的解的存在性、唯一性及无穷远处速度的研究进展，讨论二维情形特有的困难和遗留问题。</span></p>
+        <div class="resources">
+          
+          <a class="" href="https://doi.org/10.1007/s00021-023-00792-w" target="_blank" rel="noopener noreferrer">DOI 10.1007/s00021-023-00792-w</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Exterior"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Exterior" hidden>
+          <pre tabindex="0">@article{KR2023Exterior,
+  author = {Mikhail Korobkov and Xiao Ren},
+  title = {{Stationary solutions to the Navier--Stokes system in an exterior plane domain: 90 years of search, mysteries and insights}},
+  year = {2023},
+  journal = {Journal of Mathematical Fluid Mechanics},
+  volume = {25},
+  pages = {55},
+  doi = {10.1007/s00021-023-00792-w}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Force" data-kind="journal">
+      <div class="year">2023</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1007/s00220-022-04504-9" target="_blank" rel="noopener noreferrer">Existence and uniqueness for plane stationary Navier–Stokes flows with compactly supported force</a></h3>
+        <p class="authors">Julien Guillod, Mikhail Korobkov, <strong>Xiao Ren</strong></p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1007/s00220-022-04504-9" target="_blank" rel="noopener noreferrer"><i>Communications in Mathematical Physics</i> <strong>397</strong> (2023), 729–762</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2111.11042" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Force" aria-label="Summary and citation — Existence and uniqueness for plane stationary Navier–Stokes flows with compactly supported force"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Force" hidden>
+        <p><span class="en">We construct finite-Dirichlet-integral solutions in the plane for arbitrary compactly supported forces. We verify the prescribed limit at infinity in two regimes and prove uniqueness in a perturbative setting.</span><span class="zh" lang="zh-Hans">对于任意紧支集外力，我们在全平面上构造了具有有限 Dirichlet 积分的稳态解，在两类情形下验证了给定的无穷远边界条件，并证明了扰动情形下的唯一性。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2111.11042" target="_blank" rel="noopener noreferrer">arXiv:2111.11042</a>
+          <a class="" href="https://doi.org/10.1007/s00220-022-04504-9" target="_blank" rel="noopener noreferrer">DOI 10.1007/s00220-022-04504-9</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Force"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Force" hidden>
+          <pre tabindex="0">@article{GKR2023Force,
+  author = {Julien Guillod and Mikhail Korobkov and Xiao Ren},
+  title = {{Existence and uniqueness for plane stationary Navier--Stokes flows with compactly supported force}},
+  year = {2023},
+  journal = {Communications in Mathematical Physics},
+  volume = {397},
+  pages = {729--762},
+  doi = {10.1007/s00220-022-04504-9},
+  eprint = {2111.11042},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Periodic" data-kind="journal">
+      <div class="year">2022</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1007/s00208-020-02128-9" target="_blank" rel="noopener noreferrer">A Liouville theorem for axi-symmetric Navier–Stokes equations on ℝ² × 𝕋¹</a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong>, Qi S. Zhang</p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1007/s00208-020-02128-9" target="_blank" rel="noopener noreferrer"><i>Mathematische Annalen</i> <strong>383</strong> (2022), 415–431</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/1911.01571" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Periodic" aria-label="Summary and citation — A Liouville theorem for axi-symmetric Navier–Stokes equations on ℝ² × 𝕋¹"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Periodic" hidden>
+        <p><span class="en">We prove that bounded, axisymmetric mild ancient solutions which are periodic in the axial variable must be constant. This rules out a class of potential blowup profiles without imposing spatial decay.</span><span class="zh" lang="zh-Hans">我们证明，在轴向具有周期性的轴对称有界古代温和解必为常向量。该结论不需要额外的空间衰减条件，从而排除了一类可能的爆破解剖面。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/1911.01571" target="_blank" rel="noopener noreferrer">arXiv:1911.01571</a>
+          <a class="" href="https://doi.org/10.1007/s00208-020-02128-9" target="_blank" rel="noopener noreferrer">DOI 10.1007/s00208-020-02128-9</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Periodic"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Periodic" hidden>
+          <pre tabindex="0">@article{LRZ2022Periodic,
+  author = {Zhen Lei and Xiao Ren and Qi S. Zhang},
+  title = {{A Liouville theorem for axi-symmetric Navier--Stokes equations on $\mathbb{R}^2 \times \mathbb{T}^1$}},
+  year = {2022},
+  journal = {Mathematische Annalen},
+  volume = {383},
+  pages = {415--431},
+  doi = {10.1007/s00208-020-02128-9},
+  eprint = {1911.01571},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Leray" data-kind="journal">
+      <div class="year">2021</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1016/j.matpur.2021.08.010" target="_blank" rel="noopener noreferrer">Leray’s plane stationary solutions at small Reynolds numbers</a></h3>
+        <p class="authors">Mikhail V. Korobkov, <strong>Xiao Ren</strong></p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1016/j.matpur.2021.08.010" target="_blank" rel="noopener noreferrer"><i>Journal de Mathématiques Pures et Appliquées</i> <strong>158</strong> (2021), 71–89</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/2105.08898" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Leray" aria-label="Summary and citation — Leray’s plane stationary solutions at small Reynolds numbers"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Leray" hidden>
+        <p><span class="en">At small Reynolds numbers, solutions obtained by Leray’s invading domains method attain the prescribed velocity at infinity. We prove this by rescaling the expanding domains to a fixed disk.</span><span class="zh" lang="zh-Hans">在小 Reynolds 数下，我们证明用 Leray 扩张区域法构造的平面稳态解在无穷远处达到给定的速度。证明的关键是通过缩放将扩张区域化到固定的圆盘上。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/2105.08898" target="_blank" rel="noopener noreferrer">arXiv:2105.08898</a>
+          <a class="" href="https://doi.org/10.1016/j.matpur.2021.08.010" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.matpur.2021.08.010</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Leray"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Leray" hidden>
+          <pre tabindex="0">@article{KR2021Leray,
+  author = {Mikhail V. Korobkov and Xiao Ren},
+  title = {{Leray's plane stationary solutions at small Reynolds numbers}},
+  year = {2021},
+  journal = {Journal de Math{\'e}matiques Pures et Appliqu{\'e}es},
+  volume = {158},
+  pages = {71--89},
+  doi = {10.1016/j.matpur.2021.08.010},
+  eprint = {2105.08898},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Obstacle" data-kind="journal" data-selected>
+      <div class="year">2021</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1007/s00205-021-01640-9" target="_blank" rel="noopener noreferrer">Uniqueness of plane stationary Navier–Stokes flow past an obstacle</a></h3>
+        <p class="authors">Mikhail Korobkov, <strong>Xiao Ren</strong></p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1007/s00205-021-01640-9" target="_blank" rel="noopener noreferrer"><i>Archive for Rational Mechanics and Analysis</i> <strong>240</strong> (2021), 1487–1519</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://doi.org/10.1007/s00205-021-01640-9" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#book"/></svg><span class="en">Journal</span><span class="zh" lang="zh-Hans">期刊</span></a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Obstacle" aria-label="Summary and citation — Uniqueness of plane stationary Navier–Stokes flow past an obstacle"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Obstacle" hidden>
+        <p><span class="en">At small Reynolds numbers, the classical Finn–Smith flow around a planar obstacle is unique among all solutions with finite Dirichlet integral. The proof does not assume a decay rate for the velocity at infinity.</span><span class="zh" lang="zh-Hans">在小 Reynolds 数条件下，我们证明了绕平面障碍物的经典 Finn–Smith 解在所有具有有限 Dirichlet 积分的解中唯一。证明无需预先假设速度在无穷远处的衰减速率。</span></p>
+        <div class="resources">
+          
+          <a class="" href="https://doi.org/10.1007/s00205-021-01640-9" target="_blank" rel="noopener noreferrer">DOI 10.1007/s00205-021-01640-9</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Obstacle"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Obstacle" hidden>
+          <pre tabindex="0">@article{KR2021Obstacle,
+  author = {Mikhail Korobkov and Xiao Ren},
+  title = {{Uniqueness of plane stationary Navier--Stokes flow past an obstacle}},
+  year = {2021},
+  journal = {Archive for Rational Mechanics and Analysis},
+  volume = {240},
+  pages = {1487--1519},
+  doi = {10.1007/s00205-021-01640-9}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Axial" data-kind="journal">
+      <div class="year">2021</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1360/SSM-2020-0179" target="_blank" rel="noopener noreferrer"><span class="en">Liouville type theorems for axially symmetric Navier–Stokes equations</span><span class="zh" lang="zh-Hans">轴对称 Navier–Stokes 方程的 Liouville 型定理</span></a></h3>
+        <p class="authors">Zhen Lei, <strong>Xiao Ren</strong>, Qi S. Zhang</p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1360/SSM-2020-0179" target="_blank" rel="noopener noreferrer"><i>Scientia Sinica Mathematica</i> <strong>51</strong> (2021), 971–984</a> <span class="en">(in Chinese)</span><span class="zh" lang="zh-Hans">（中文）</span></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://doi.org/10.1360/SSM-2020-0179" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#book"/></svg><span class="en">Journal</span><span class="zh" lang="zh-Hans">期刊</span></a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Axial" aria-label="Summary and citation — Liouville type theorems for axially symmetric Navier–Stokes equations"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Axial" hidden>
+        <p><span class="en">We study bounded ancient solutions of the axisymmetric equations. Energy and compactness arguments give Liouville theorems under additional assumptions on the swirl. This article is in Chinese.</span><span class="zh" lang="zh-Hans">本文研究轴对称 Navier–Stokes 方程的有界古代解。我们结合能量估计与紧性方法，在旋转分量满足一定条件时证明了 Liouville 型定理。本文以中文发表。</span></p>
+        <div class="resources">
+          
+          <a class="" href="https://doi.org/10.1360/SSM-2020-0179" target="_blank" rel="noopener noreferrer">DOI 10.1360/SSM-2020-0179</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Axial"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Axial" hidden>
+          <pre tabindex="0">@article{LRZ2021Axial,
+  author = {Zhen Lei and Xiao Ren and Qi S. Zhang},
+  title = {{Liouville type theorems for axially symmetric Navier--Stokes equations}},
+  year = {2021},
+  journal = {Scientia Sinica Mathematica},
+  volume = {51},
+  pages = {971--984},
+  doi = {10.1360/SSM-2020-0179},
+  note = {In Chinese}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="paper" id="Convection" data-kind="journal">
+      <div class="year">2020</div>
+      <div class="citation">
+        <h3><a class="" href="https://doi.org/10.1007/s00220-019-03584-4" target="_blank" rel="noopener noreferrer">On the Constantin–Lax–Majda model with convection</a></h3>
+        <p class="authors">Zhen Lei, Jie Liu, <strong>Xiao Ren</strong></p>
+        <p class="venue"><a class="journal" href="https://doi.org/10.1007/s00220-019-03584-4" target="_blank" rel="noopener noreferrer"><i>Communications in Mathematical Physics</i> <strong>375</strong> (2020), 765–783</a></p>
+      </div>
+      <div class="actions">
+        <a class="pdf" href="https://arxiv.org/pdf/1811.09754" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>PDF</a>
+        <button class="reveal" aria-expanded="false" aria-controls="notes-Convection" aria-label="Summary and citation — On the Constantin–Lax–Majda model with convection"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="notes" id="notes-Convection" hidden>
+        <p><span class="en">For the De Gregorio model, we prove global well-posedness for initial vorticity of one sign. We also obtain exponential stability of the ground states without imposing a zero-mean condition.</span><span class="zh" lang="zh-Hans">对于 De Gregorio 模型，我们证明了初始涡量不变号时的整体适定性，并在去掉零均值条件的情况下证明了基态的指数稳定性。</span></p>
+        <div class="resources">
+          <a class="" href="https://arxiv.org/abs/1811.09754" target="_blank" rel="noopener noreferrer">arXiv:1811.09754</a>
+          <a class="" href="https://doi.org/10.1007/s00220-019-03584-4" target="_blank" rel="noopener noreferrer">DOI 10.1007/s00220-019-03584-4</a>
+          <button class="bib-toggle" aria-expanded="false" aria-controls="bib-Convection"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>BibTeX</button>
+        </div>
+        <div class="bib" id="bib-Convection" hidden>
+          <pre tabindex="0">@article{LLR2020Convection,
+  author = {Zhen Lei and Jie Liu and Xiao Ren},
+  title = {{On the Constantin--Lax--Majda model with convection}},
+  year = {2020},
+  journal = {Communications in Mathematical Physics},
+  volume = {375},
+  pages = {765--783},
+  doi = {10.1007/s00220-019-03584-4},
+  eprint = {1811.09754},
+  archivePrefix = {arXiv},
+  primaryClass = {math.AP}
+}</pre>
+          <button class="copy"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span class="en">Copy</span><span class="zh" lang="zh-Hans">复制</span></button>
+        </div>
+      </div>
+    </article>
+    </div>
+    <p class="empty" hidden><span class="en">No matching papers. Try a different name, topic or year.</span><span class="zh" lang="zh-Hans">未找到匹配的论文。请尝试其他姓名、主题或年份。</span></p>
+    <button class="show-all"><span class="en">View all 20 papers</span><span class="zh" lang="zh-Hans">查看全部 20 篇论文</span></button>
+  </section>
+  <section id="talks" class="wrap section" aria-labelledby="talk-title">
+    <div class="section-bar"><h2 id="talk-title"><span class="en">Selected talks</span><span class="zh" lang="zh-Hans">学术报告选录</span></h2></div>
+    <article class="talk"><div class="date"><span class="en">21 July 2026</span><span class="zh" lang="zh-Hans">2026年7月21日</span></div><div><h3><a class="" href="https://its-mathfluids.lab.westlake.edu.cn/info/1039/1184.htm" target="_blank" rel="noopener noreferrer">How a strong magnetic field stabilizes large MHD perturbations: the case of unequal viscosity and resistivity</a></h3><p><span class="en">9th Workshop on Mathematical Fluid Dynamics, Westlake University</span><span class="zh" lang="zh-Hans">第九届数学流体力学研讨会，西湖大学</span></p></div></article>
+    <article class="talk"><div class="date"><span class="en">21 January 2026</span><span class="zh" lang="zh-Hans">2026年1月21日</span></div><div><h3><a class="" href="https://its-mathfluids.lab.westlake.edu.cn/info/1040/1141.htm" target="_blank" rel="noopener noreferrer">Forward self-similar solutions to the 2D Navier–Stokes equations</a></h3><p><span class="en">Westlake University, Hangzhou</span><span class="zh" lang="zh-Hans">西湖大学，杭州</span></p></div></article>
+    <article class="talk"><div class="date"><span class="en">7 April 2025</span><span class="zh" lang="zh-Hans">2025年4月7日</span></div><div><h3><a class="" href="https://bicmr.pku.edu.cn/content/show/46-3586.html" target="_blank" rel="noopener noreferrer">A geometric characterization of potential Navier–Stokes singularities</a></h3><p><span class="en">Beijing International Center for Mathematical Research, Peking University</span><span class="zh" lang="zh-Hans">北京大学北京国际数学研究中心</span></p></div></article>
+    <article class="talk"><div class="date"><span class="en">24–25 December 2024</span><span class="zh" lang="zh-Hans">2024年12月24–25日</span></div><div><h3><a class="" href="https://its-mathfluids.lab.westlake.edu.cn/info/1040/1082.htm" target="_blank" rel="noopener noreferrer">Global solutions to the Euler–Coriolis system</a></h3><p><span class="en">Two lectures at Westlake University, Hangzhou</span><span class="zh" lang="zh-Hans">西湖大学系列讲座（两讲），杭州</span></p></div></article>
+  </section>
+  <section id="background" class="wrap section" aria-labelledby="bg-title">
+    <div class="section-bar"><h2 id="bg-title"><span class="en">Academic background</span><span class="zh" lang="zh-Hans">学术经历</span></h2><a class="cv" href="Xiao-Ren-CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#file"/></svg><span class="en">Curriculum vitae</span><span class="zh" lang="zh-Hans">个人简历</span></a></div>
+    <div class="positions">
+      <div class="position"><div class="date"><span class="en">2025 – present</span><span class="zh" lang="zh-Hans">2025 年至今</span></div><div><h3><span class="en">Assistant Professor</span><span class="zh" lang="zh-Hans">助理教授</span></h3><p><span class="en">Center for Applied Mathematics, Fudan University</span><span class="zh" lang="zh-Hans">复旦大学应用数学中心</span></p></div></div>
+      <div class="position"><div class="date"><span class="en">2023 – 2025</span><span class="zh" lang="zh-Hans">2023 – 2025</span></div><div><h3><span class="en">Boya Postdoctoral Researcher</span><span class="zh" lang="zh-Hans">博雅博士后</span></h3><p><span class="en">Beijing International Center for Mathematical Research, Peking University · Mentored by Gang Tian</span><span class="zh" lang="zh-Hans">北京大学北京国际数学研究中心，合作导师田刚教授</span></p></div></div>
+      <div class="position"><div class="date"><span class="en">2023</span><span class="zh" lang="zh-Hans">2023</span></div><div><h3><span class="en">PhD in Applied Mathematics</span><span class="zh" lang="zh-Hans">应用数学博士</span></h3><p><span class="en">Fudan University · Advised by Zhen Lei</span><span class="zh" lang="zh-Hans">复旦大学，导师雷震教授</span></p></div></div>
+      <div class="position"><div class="date"><span class="en">2018</span><span class="zh" lang="zh-Hans">2018</span></div><div><h3><span class="en">Bachelor’s degree</span><span class="zh" lang="zh-Hans">学士</span></h3><p><span class="en">Fudan University</span><span class="zh" lang="zh-Hans">复旦大学</span></p></div></div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap foot-inner">
+    <div>
+      <h2><span class="en">Contact</span><span class="zh" lang="zh-Hans">联系方式</span></h2>
+      <div class="contact-links"><a href="mailto:xren@fudan.edu.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>xren@fudan.edu.cn</a><a class="" href="https://am.fudan.edu.cn/0e/f9/c48463a724729/page.htm" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#school"/></svg><span class="en">Fudan profile</span><span class="zh" lang="zh-Hans">复旦大学教师介绍</span></a></div>
+    </div>
+    <address>
+      <span class="en">Center for Applied Mathematics, Fudan University<br>Room 328, Building D1, Bay Valley II<br>Yangpu District, Shanghai 200438, China</span><span class="zh" lang="zh-Hans">复旦大学应用数学中心<br>上海市杨浦区湾谷科技园二期 D1 栋 328 室<br>邮编 200438</span>
+    </address>
+  </div>
+  <div class="wrap credits"><span>© 2026 Xiao Ren</span><a href="#about"><span class="en">Back to top</span><span class="zh" lang="zh-Hans">回到顶部</span></a></div>
+</footer>
+</body>
+</html>
